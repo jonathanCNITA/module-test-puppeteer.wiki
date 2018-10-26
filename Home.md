@@ -2,7 +2,12 @@ Welcome to the module-test-puppeteer wiki!
 
 [doc puppeteer](https://developers.google.com/web/tools/puppeteer/)
 
-**lire un seul test:**
+
+**Read all tests**
+```
+npm test
+```
+**Read one test:**
 ````
 $ npm test --runTestByPath signin.test.js
 ````
